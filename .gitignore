@@ -3,3 +3,7 @@ dev
 *.egg-info
 test.sock
 *.pyc
+.venv
+.tox
+AUTHORS
+ChangeLog
