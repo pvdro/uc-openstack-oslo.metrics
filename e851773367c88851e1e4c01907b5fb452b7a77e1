@@ -1,0 +1,10 @@
+Code-Review+2: Thierry Carrez <thierry@openstack.org>
+Code-Review+2: Hervé Beraud <hberaud@redhat.com>
+Code-Review+2: Ben Nemec <openstack@nemebean.com>
+Workflow+1: Ben Nemec <openstack@nemebean.com>
+Verified+2: Zuul
+Submitted-by: Zuul
+Submitted-at: Thu, 11 Jun 2020 14:28:08 +0000
+Reviewed-on: https://review.opendev.org/730753
+Project: openstack/oslo.metrics
+Branch: refs/heads/master
