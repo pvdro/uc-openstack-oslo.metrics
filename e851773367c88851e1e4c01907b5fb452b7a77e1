@@ -2,6 +2,23 @@
   "comments": [
     {
       "key": {
+        "uuid": "ff570b3c_fd12d861",
+        "filename": "requirements.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 308
+      },
+      "writtenOn": "2020-06-11T12:57:48Z",
+      "side": 1,
+      "message": "We\u0027ll probably want to set those to \u003e\u003d so that they pass requirements tests.",
+      "revId": "e851773367c88851e1e4c01907b5fb452b7a77e1",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ff570b3c_b3a6e852",
         "filename": "setup.cfg",
         "patchSetId": 2
