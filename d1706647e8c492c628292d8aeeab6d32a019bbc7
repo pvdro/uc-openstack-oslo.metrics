@@ -1,0 +1,72 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ff570b3c_2b2d18a8",
+        "filename": "oslo_metrics/__main__.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 308
+      },
+      "writtenOn": "2020-06-12T11:29:25Z",
+      "side": 1,
+      "message": "Should retain LINE Corp. copyright",
+      "revId": "d1706647e8c492c628292d8aeeab6d32a019bbc7",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ff570b3c_6b18b083",
+        "filename": "oslo_metrics/message_router.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 308
+      },
+      "writtenOn": "2020-06-12T11:29:25Z",
+      "side": 1,
+      "message": "Should retain LINE Corp. copyright",
+      "revId": "d1706647e8c492c628292d8aeeab6d32a019bbc7",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ff570b3c_4b1b2c7f",
+        "filename": "oslo_metrics/message_type.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 308
+      },
+      "writtenOn": "2020-06-12T11:29:25Z",
+      "side": 1,
+      "message": "Should retain LINE Corp. copyright",
+      "revId": "d1706647e8c492c628292d8aeeab6d32a019bbc7",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ff570b3c_ab12c860",
+        "filename": "oslo_metrics/metrics/oslo_messaging.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 308
+      },
+      "writtenOn": "2020-06-12T11:29:25Z",
+      "side": 1,
+      "message": "Should retain LINE Corp. copyright",
+      "revId": "d1706647e8c492c628292d8aeeab6d32a019bbc7",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543",
+      "unresolved": false
+    }
+  ]
+}
