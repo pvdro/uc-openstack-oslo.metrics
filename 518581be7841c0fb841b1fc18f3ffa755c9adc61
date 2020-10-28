@@ -71,6 +71,30 @@
     },
     {
       "key": {
+        "uuid": "1f621f24_a2908050",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 32523
+      },
+      "writtenOn": "2020-10-28T12:25:49Z",
+      "side": 1,
+      "message": "Just to make sure that socket is not in use. Or should we just raise an error if any file/dir exists at the same path?",
+      "parentUuid": "1f621f24_1ca559b6",
+      "range": {
+        "startLine": 11,
+        "startChar": 2,
+        "endLine": 11,
+        "endChar": 67
+      },
+      "revId": "518581be7841c0fb841b1fc18f3ffa755c9adc61",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1f621f24_bc7c2521",
         "filename": "/COMMIT_MSG",
         "patchSetId": 4
@@ -82,6 +106,30 @@
       "writtenOn": "2020-10-28T10:24:52Z",
       "side": 1,
       "message": "Are we sure we want to do this?\n\nMaybe we could start by initiating a related discussion before, thoughts?",
+      "range": {
+        "startLine": 12,
+        "startChar": 0,
+        "endLine": 13,
+        "endChar": 59
+      },
+      "revId": "518581be7841c0fb841b1fc18f3ffa755c9adc61",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1f621f24_2293d051",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 32523
+      },
+      "writtenOn": "2020-10-28T12:25:49Z",
+      "side": 1,
+      "message": "IIUC, usually we run other services with other users with the same name e.g. nova services with nova user, neutron services with neutron server. So in order for those process to send metrics we will have to change the permission for socket file.",
+      "parentUuid": "1f621f24_bc7c2521",
       "range": {
         "startLine": 12,
         "startChar": 0,
