@@ -210,6 +210,30 @@
       "revId": "518581be7841c0fb841b1fc18f3ffa755c9adc61",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1f621f24_4ddc3d18",
+        "filename": "oslo_metrics/__main__.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 28522
+      },
+      "writtenOn": "2020-10-28T15:51:07Z",
+      "side": 1,
+      "message": "You\u0027re right, we shouldn\u0027t remove the socket if she is used by another process.",
+      "parentUuid": "1f621f24_227d90e7",
+      "range": {
+        "startLine": 62,
+        "startChar": 12,
+        "endLine": 62,
+        "endChar": 43
+      },
+      "revId": "518581be7841c0fb841b1fc18f3ffa755c9adc61",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543",
+      "unresolved": false
     }
   ]
 }
