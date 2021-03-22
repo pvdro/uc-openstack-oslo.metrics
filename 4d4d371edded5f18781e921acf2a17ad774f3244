@@ -1,0 +1,9 @@
+Code-Review+2: Hervé Beraud <herveberaud.pro@gmail.com>
+Code-Review+2: Thierry Carrez <thierry@openstack.org>
+Workflow+1: Thierry Carrez <thierry@openstack.org>
+Verified+2: Zuul
+Submitted-by: Zuul
+Submitted-at: Mon, 22 Mar 2021 09:20:03 +0000
+Reviewed-on: https://review.opendev.org/c/openstack/oslo.metrics/+/781376
+Project: openstack/oslo.metrics
+Branch: refs/heads/stable/wallaby
