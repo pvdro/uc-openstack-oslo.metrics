@@ -21,6 +21,7 @@ Check that messages are processed correctly
 from unittest import mock
 
 from oslo_metrics import message_router
+from oslo_metrics import message_type
 from oslotest import base
 import prometheus_client
 
