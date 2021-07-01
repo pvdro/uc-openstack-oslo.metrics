@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "fb091384_9724214c",
+        "filename": "doc/source/user/usage.rst",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 15334
+      },
+      "writtenOn": "2021-07-01T12:38:13Z",
+      "side": 1,
+      "message": "The heading characters are off here [1]. They\u0027re also off in some of the other docs though. This would be a good follow-up if you have a moment\n\n[1] https://docs.openstack.org/doc-contrib-guide/rst-conv/titles.html",
+      "range": {
+        "startLine": 11,
+        "startChar": 0,
+        "endLine": 11,
+        "endChar": 21
+      },
+      "revId": "d33cf5839ff7d6337d42cc9eeb6021983b796da5",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543",
+      "unresolved": true
+    }
+  ]
+}
