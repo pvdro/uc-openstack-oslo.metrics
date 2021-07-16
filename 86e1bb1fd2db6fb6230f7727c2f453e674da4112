@@ -1,0 +1,9 @@
+Code-Review+2: Thierry Carrez <thierry@openstack.org>
+Code-Review+2: Stephen Finucane <stephenfin@redhat.com>
+Workflow+1: Stephen Finucane <stephenfin@redhat.com>
+Verified+2: Zuul
+Submitted-by: Zuul
+Submitted-at: Fri, 16 Jul 2021 13:25:35 +0000
+Reviewed-on: https://review.opendev.org/c/openstack/oslo.metrics/+/799005
+Project: openstack/oslo.metrics
+Branch: refs/heads/master
