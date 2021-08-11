@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "63b9ecf9_d94a8f11",
+        "filename": "tox.ini",
+        "patchSetId": 2
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 28522
+      },
+      "writtenOn": "2021-08-11T13:05:13Z",
+      "side": 1,
+      "message": "Still there.",
+      "range": {
+        "startLine": 8,
+        "startChar": 0,
+        "endLine": 8,
+        "endChar": 19
+      },
+      "revId": "68c48e4c4481f42a36b9c5144e9df8e428ba849f",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6cac98b4_237033e6",
+        "filename": "tox.ini",
+        "patchSetId": 2
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 28522
+      },
+      "writtenOn": "2021-08-11T13:05:13Z",
+      "side": 1,
+      "message": "Still there.",
+      "range": {
+        "startLine": 27,
+        "startChar": 0,
+        "endLine": 27,
+        "endChar": 19
+      },
+      "revId": "68c48e4c4481f42a36b9c5144e9df8e428ba849f",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "84dd841f_f053c017",
+        "filename": "tox.ini",
+        "patchSetId": 2
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 28522
+      },
+      "writtenOn": "2021-08-11T13:05:13Z",
+      "side": 1,
+      "message": "Still there.",
+      "range": {
+        "startLine": 55,
+        "startChar": 0,
+        "endLine": 55,
+        "endChar": 19
+      },
+      "revId": "68c48e4c4481f42a36b9c5144e9df8e428ba849f",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543",
+      "unresolved": true
+    }
+  ]
+}
