@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6ea5e3ab_15c8bf3f",
+        "filename": ".pre-commit-config.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 7345
+      },
+      "writtenOn": "2021-08-24T15:44:08Z",
+      "side": 1,
+      "message": "s/prevend/prevent/",
+      "range": {
+        "startLine": 2,
+        "startChar": 44,
+        "endLine": 2,
+        "endChar": 48
+      },
+      "revId": "f1fcbaef30d312fdb9b560810c922e7033348294",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543",
+      "unresolved": true
+    }
+  ]
+}
