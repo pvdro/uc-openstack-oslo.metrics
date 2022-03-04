@@ -16,6 +16,23 @@
       "message": "recheck",
       "revId": "466040f8ce3855ec74342a0fa7d8bbb825efdf34",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b4928879_a1bea7c8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 17685
+      },
+      "writtenOn": "2022-03-04T20:10:03Z",
+      "side": 1,
+      "message": "Looks good + generated patch. Fast-approving.",
+      "revId": "466040f8ce3855ec74342a0fa7d8bbb825efdf34",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
