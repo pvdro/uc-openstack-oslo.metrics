@@ -1,0 +1,9 @@
+Code-Review+2: Thierry Carrez <thierry@openstack.org>
+Code-Review+2: Hervé Beraud <herveberaud.pro@gmail.com>
+Workflow+1: Hervé Beraud <herveberaud.pro@gmail.com>
+Verified+2: Zuul
+Submitted-by: Zuul
+Submitted-at: Tue, 08 Mar 2022 15:14:49 +0000
+Reviewed-on: https://review.opendev.org/c/openstack/oslo.metrics/+/832073
+Project: openstack/oslo.metrics
+Branch: refs/heads/master
