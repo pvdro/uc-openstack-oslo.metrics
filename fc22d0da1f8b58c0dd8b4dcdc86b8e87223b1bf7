@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "424f9b04_4e450b77",
+        "filename": ".zuul.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 15334
+      },
+      "writtenOn": "2022-05-05T16:56:33Z",
+      "side": 1,
+      "message": "Drop the version specifier if this is independently released (which I assume it is, to say the bot didn\u0027t catch this)\n\n  openstack-python3-jobs",
+      "revId": "fc22d0da1f8b58c0dd8b4dcdc86b8e87223b1bf7",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "95636aec_a0868cf4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 15334
+      },
+      "writtenOn": "2022-05-05T16:56:33Z",
+      "side": 1,
+      "message": "nit on the zuul.yaml changes",
+      "revId": "fc22d0da1f8b58c0dd8b4dcdc86b8e87223b1bf7",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
