@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "52296a50_56499fd8",
+        "filename": ".zuul.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 15334
+      },
+      "writtenOn": "2022-05-05T17:05:28Z",
+      "side": 1,
+      "message": "Switch to the unversioned job template if this is a project following the independent release process:\n\n  openstack-python3-jobs",
+      "revId": "1fb9f1462620583a8dfe5225ec7b5256062ffcc1",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
