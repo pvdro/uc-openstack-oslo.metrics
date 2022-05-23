@@ -54,6 +54,24 @@
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     },
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "6f8c3108_633f7e9d",
+        "filename": ".zuul.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 28522
+      },
+      "writtenOn": "2022-05-23T09:44:18Z",
+      "side": 1,
+      "message": "Good questions. \n\nConcerning the bot I don\u0027t know why it didn\u0027t handled this for us.\n\nConcerning the independent release model, for now I don\u0027t think this project should move to this model. This deliverable is coupled with oslo.messaging so I\u0027d argue that it\u0027s better to keep them aligned under the same release model.",
+      "parentUuid": "c478c686_4b31f84d",
+      "revId": "fc22d0da1f8b58c0dd8b4dcdc86b8e87223b1bf7",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "95636aec_a0868cf4",
