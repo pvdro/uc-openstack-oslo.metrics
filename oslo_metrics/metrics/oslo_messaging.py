@@ -73,3 +73,103 @@ rpc_client_exception_total = prometheus_client.Counter(
     'oslo_messaging_rpc_client_exception_total',
     'Total number of exception while RPC processing.',
     rpc_client_common_labels + ['exception', ])
+
+# Serialization metrics
+serialization_common_labels = ['process']
+
+serialized_messages_total = prometheus_client.Counter(
+    'oslo_messaging_serialized_messages_total',
+    "Total number of oslo messages serialized.",
+    serialization_common_labels,
+)
+
+serialized_messages_bytes = prometheus_client.Counter(
+    'oslo_messaging_serialized_messages_bytes',
+    "Total size in bytes of oslo messages serialized.",
+    serialization_common_labels,
+)
+
+serialized_messages_lag_seconds = prometheus_client.Counter(
+    'oslo_messaging_serialized_messages_lag_seconds',
+    "Total lag in seconds accumulated in serialized oslo messages.",
+    serialization_common_labels,
+)
+
+serialized_messages_per_method_total = prometheus_client.Counter(
+    'oslo_messaging_serialized_messages_per_method_total',
+    "Total number of method calls serialized by method.",
+    serialization_common_labels + ['method'],
+)
+
+serialized_messages_per_method_bytes = prometheus_client.Counter(
+    'oslo_messaging_serialized_messages_per_method_bytes',
+    "Total number of method calls serialized by method.",
+    serialization_common_labels + ['method'],
+)
+
+serialized_results_total = prometheus_client.Counter(
+    'oslo_messaging_serialized_results_total',
+    "Total number of results serialized.",
+    serialization_common_labels,
+)
+
+serialized_results_bytes = prometheus_client.Counter(
+    'oslo_messaging_serialized_results_bytes',
+    "Total size of results serialized.",
+    serialization_common_labels,
+)
+
+serialized_resources_total = prometheus_client.Counter(
+    'oslo_messaging_serialized_resources_total',
+    "Total number of results serialized.",
+    serialization_common_labels + ['resource'],
+)
+
+# Deser
+deserialized_messages_total = prometheus_client.Counter(
+    'oslo_messaging_deserialized_messages_total',
+    "Total number of oslo messages deserialized.",
+    serialization_common_labels,
+)
+
+deserialized_messages_bytes = prometheus_client.Counter(
+    'oslo_messaging_deserialized_messages_bytes',
+    "Total size in bytes of oslo messages deserialized.",
+    serialization_common_labels,
+)
+
+deserialized_messages_lag_seconds = prometheus_client.Counter(
+    'oslo_messaging_deserialized_messages_lag_seconds',
+    "Total lag in seconds accumulated in deserialized oslo messages.",
+    serialization_common_labels,
+)
+
+deserialized_messages_per_method_total = prometheus_client.Counter(
+    'oslo_messaging_deserialized_messages_per_method_total',
+    "Total number of method calls deserialized by method.",
+    serialization_common_labels + ['method'],
+)
+
+deserialized_messages_per_method_bytes = prometheus_client.Counter(
+    'oslo_messaging_deserialized_messages_per_method_bytes',
+    "Total number of method calls deserialized by method.",
+    serialization_common_labels + ['method'],
+)
+
+deserialized_results_total = prometheus_client.Counter(
+    'oslo_messaging_deserialized_results_total',
+    "Total number of results deserialized.",
+    serialization_common_labels,
+)
+
+deserialized_results_bytes = prometheus_client.Counter(
+    'oslo_messaging_deserialized_results_bytes',
+    "Total size of results deserialized.",
+    serialization_common_labels,
+)
+
+deserialized_resources_total = prometheus_client.Counter(
+    'oslo_messaging_deserialized_resources_total',
+    "Total number of results deserialized.",
+    serialization_common_labels + ['resource'],
+)
