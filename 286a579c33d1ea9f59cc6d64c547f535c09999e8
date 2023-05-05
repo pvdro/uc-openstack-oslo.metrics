@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "58630ed6_798e211d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 15334
+      },
+      "writtenOn": "2023-05-05T12:09:54Z",
+      "side": 1,
+      "message": "I don\u0027t think we want to make the changes to .zuul.yaml",
+      "revId": "286a579c33d1ea9f59cc6d64c547f535c09999e8",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
