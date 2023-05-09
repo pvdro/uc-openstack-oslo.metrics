@@ -77,5 +77,5 @@ class MessageRouter():
             LOG.error("Failed to perform metric actionv %s, %s: %s" %
                       (metric.action.action, metric.action.value, e))
             return
-        LOG.info("Perform action %s for %s metrics" %
-                 (metric.action.action, metric.name))
+        LOG.debug("Perform action %s for %s metrics" %
+                  (metric.action.action, metric.name))
