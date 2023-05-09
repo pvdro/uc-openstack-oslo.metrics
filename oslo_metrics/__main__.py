@@ -20,6 +20,7 @@ import socket
 import sys
 import threading
 from wsgiref.simple_server import make_server
+from wsgiref.simple_server import WSGIRequestHandler
 
 from oslo_config import cfg
 from oslo_log import log as logging
@@ -83,6 +84,13 @@ class MetricsListener():
         self.start = False
 
 
+class _SilentHandler(WSGIRequestHandler):
+    """WSGI handler that does not log requests."""
+
+    def log_message(self, format, *args):
+        """Log nothing."""
+
+
 httpd = None
 
 
@@ -107,7 +115,8 @@ def main():
     app = make_wsgi_app()
     try:
         global httpd
-        httpd = make_server('', CONF.oslo_metrics.prometheus_port, app)
+        httpd = make_server('', CONF.oslo_metrics.prometheus_port, app,
+                            handler_class=_SilentHandler)
         signal.signal(signal.SIGTERM, handle_sigterm)
         httpd.serve_forever()
     except KeyboardInterrupt:
