@@ -64,7 +64,7 @@ class MessageRouter():
             LOG.error("Failed to load labels func from metrics %s: %s" %
                       (metric.name, e))
             return
-        LOG.info("Get labels with %s: %s" % (metric.name, metric.labels))
+        LOG.debug("Get labels with %s: %s" % (metric.name, metric.labels))
 
         # perform action
         try:
