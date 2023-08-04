@@ -27,7 +27,7 @@ class MetricValidationError(Exception):
 
 
 class MetricAction():
-    actions = ['inc', 'observe']
+    actions = ['inc', 'observe', 'set']
 
     def __init__(self, action, value):
         if action not in self.actions:

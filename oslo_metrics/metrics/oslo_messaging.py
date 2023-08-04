@@ -173,3 +173,9 @@ deserialized_resources_total = prometheus_client.Counter(
     "Total number of results deserialized.",
     serialization_common_labels + ['resource'],
 )
+
+rabbit_stream_last_read_offset = prometheus_client.Gauge(
+    'oslo_messaging_rabbit_stream_last_read_offset',
+    "Last stream queue message offset (header x-stream-offset).",
+    serialization_common_labels + ['exchange']
+)
