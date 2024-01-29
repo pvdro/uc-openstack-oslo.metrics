@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ae2b4c2f_06564a02",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 9816
+      },
+      "writtenOn": "2024-01-29T08:42:54Z",
+      "side": 1,
+      "message": "I\u0027ll do fast-approval because of no logic change",
+      "revId": "7f22adece345450c85a9b9a0c6ba555c698bf43f",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
