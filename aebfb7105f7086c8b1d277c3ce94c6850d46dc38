@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "23000cbe_c4c235e5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 17685
+      },
+      "writtenOn": "2024-03-12T12:36:42Z",
+      "side": 1,
+      "message": "generated patch, lgtm, fast-approving.",
+      "revId": "aebfb7105f7086c8b1d277c3ce94c6850d46dc38",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
