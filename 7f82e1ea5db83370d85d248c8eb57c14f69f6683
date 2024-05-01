@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "30563a98_e39dd277",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 9816
+      },
+      "writtenOn": "2024-05-01T06:40:06Z",
+      "side": 1,
+      "message": "Self-approving because similar changes were already merged in some repos.",
+      "revId": "7f82e1ea5db83370d85d248c8eb57c14f69f6683",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
