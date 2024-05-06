@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "757126c0_4e03c04e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 17685
+      },
+      "writtenOn": "2024-05-06T07:31:15Z",
+      "side": 1,
+      "message": "generated patch, LGTM, let\u0027s merge this.",
+      "revId": "44b3d03ba772d88d63d7955ce7dcd5242e7b6745",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
