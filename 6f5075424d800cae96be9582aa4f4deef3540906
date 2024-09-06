@@ -1,0 +1,9 @@
+Workflow+1: Elod Illes <elod.illes@est.tech>
+Verified+2: Zuul
+Code-Review+2: Elod Illes <elod.illes@est.tech>
+Submitted-by: Zuul
+Submitted-at: Fri, 06 Sep 2024 11:11:46 +0000
+Reviewed-on: https://review.opendev.org/c/openstack/oslo.metrics/+/928200
+Comments-Total: 1
+Project: openstack/oslo.metrics
+Branch: refs/heads/stable/2024.2
