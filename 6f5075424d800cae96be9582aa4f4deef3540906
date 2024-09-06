@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3fd43b28_58bddf23",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 17685
+      },
+      "writtenOn": "2024-09-06T10:31:47Z",
+      "side": 1,
+      "message": "Generated patch, looks good. Needs to be merged as soon as possible, fast-approving.",
+      "revId": "6f5075424d800cae96be9582aa4f4deef3540906",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
