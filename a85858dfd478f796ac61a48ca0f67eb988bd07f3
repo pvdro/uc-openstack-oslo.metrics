@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "80f749ef_1be87e44",
+        "filename": "oslo_metrics/__main__.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 9816
+      },
+      "writtenOn": "2024-10-19T15:23:38Z",
+      "side": 1,
+      "message": "Do we even need this setLevel ? IIUC the default log level is INFO and users can enable debug by debug option or --debug.",
+      "range": {
+        "startLine": 47,
+        "startChar": 0,
+        "endLine": 47,
+        "endChar": 33
+      },
+      "revId": "a85858dfd478f796ac61a48ca0f67eb988bd07f3",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
