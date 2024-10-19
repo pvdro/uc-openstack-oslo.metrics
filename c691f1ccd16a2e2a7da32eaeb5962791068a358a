@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "259c5a51_0ff66af5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 9816
+      },
+      "writtenOn": "2024-10-19T15:22:18Z",
+      "side": 1,
+      "message": "Doesn\u0027t this silence eny logs (eg error logs) within the prometheus proxy server ? Logging every single log may cause too verbose log but disabling all may hide something useful for debugging.\nIf the log can be useful in debugging scenarios then at least we need a knob to re-enable the logging",
+      "revId": "c691f1ccd16a2e2a7da32eaeb5962791068a358a",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
