@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c480516c_236e3fc3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 9816
+      },
+      "writtenOn": "2024-10-21T11:32:25Z",
+      "side": 1,
+      "message": "Trivial permission fix, which affects only doc build. Fast-merging",
+      "revId": "f4fed61dffbb8d2545337b521003f7c61bc7aa16",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
