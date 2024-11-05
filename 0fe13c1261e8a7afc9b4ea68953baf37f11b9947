@@ -1,0 +1,8 @@
+Workflow+1: Daniel Bengtsson <dbengt@redhat.com>
+Verified+2: Zuul
+Code-Review+2: Daniel Bengtsson <dbengt@redhat.com>
+Submitted-by: Zuul
+Submitted-at: Tue, 05 Nov 2024 13:31:00 +0000
+Reviewed-on: https://review.opendev.org/c/openstack/oslo.metrics/+/932810
+Project: openstack/oslo.metrics
+Branch: refs/heads/master
