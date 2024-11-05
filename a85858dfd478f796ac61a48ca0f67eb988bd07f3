@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "838864f3_859e021f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31245
+      },
+      "writtenOn": "2024-11-05T11:36:09Z",
+      "side": 1,
+      "message": "I agree with Takashi. Could you please provide more detailed information about the reasoning behind this change, particularly any impacts or benefits this adjustment brings?",
+      "revId": "a85858dfd478f796ac61a48ca0f67eb988bd07f3",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "80f749ef_1be87e44",
