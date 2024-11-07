@@ -63,6 +63,47 @@
       },
       "revId": "a85858dfd478f796ac61a48ca0f67eb988bd07f3",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "df10f8f4_2db611c5",
+        "filename": "oslo_metrics/__main__.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 10342
+      },
+      "writtenOn": "2024-11-07T23:33:36Z",
+      "side": 1,
+      "message": "++ IMO we should remove this line",
+      "parentUuid": "f3acc398_174c564e",
+      "range": {
+        "startLine": 47,
+        "startChar": 0,
+        "endLine": 47,
+        "endChar": 33
+      },
+      "revId": "a85858dfd478f796ac61a48ca0f67eb988bd07f3",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "953f427d_9816bc48",
+        "filename": "oslo_metrics/message_router.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 10342
+      },
+      "writtenOn": "2024-11-07T23:33:36Z",
+      "side": 1,
+      "message": "I\u0027m obviously not the submitter, but my reading of this implies we\u0027re printing a log message at INFO for each metric sent -- that does seem quite excessive when looking at  https://docs.openstack.org/oslo.log/victoria/user/guidelines.html#definition-of-log-levels",
+      "revId": "a85858dfd478f796ac61a48ca0f67eb988bd07f3",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
