@@ -16,6 +16,23 @@
       "message": "Doesn\u0027t this silence eny logs (eg error logs) within the prometheus proxy server ? Logging every single log may cause too verbose log but disabling all may hide something useful for debugging.\nIf the log can be useful in debugging scenarios then at least we need a knob to re-enable the logging",
       "revId": "c691f1ccd16a2e2a7da32eaeb5962791068a358a",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3fd48d58_3eebcf08",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 11583
+      },
+      "writtenOn": "2024-11-14T09:38:16Z",
+      "side": 1,
+      "message": "I will double check with the team, but I believe we introduced this since logging inside a greenthread was blocking the metrics server",
+      "revId": "c691f1ccd16a2e2a7da32eaeb5962791068a358a",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
