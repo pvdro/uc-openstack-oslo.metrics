@@ -33,6 +33,24 @@
       "message": "I will double check with the team, but I believe we introduced this since logging inside a greenthread was blocking the metrics server",
       "revId": "c691f1ccd16a2e2a7da32eaeb5962791068a358a",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e3cfbfa8_acb7b5e3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 9816
+      },
+      "writtenOn": "2024-11-14T09:50:16Z",
+      "side": 1,
+      "message": "Please correct me if I\u0027m wrong, but IIUC the logging is used by the oslo-metric server process which does not use eventlet. So I don\u0027t know how it can be related to greenthread.",
+      "parentUuid": "3fd48d58_3eebcf08",
+      "revId": "c691f1ccd16a2e2a7da32eaeb5962791068a358a",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
