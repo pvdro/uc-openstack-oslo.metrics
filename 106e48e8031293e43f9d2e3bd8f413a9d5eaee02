@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "90ccf42e_8afbbb2c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 28522
+      },
+      "writtenOn": "2024-11-14T11:50:45Z",
+      "side": 1,
+      "message": "Previous comments seems all addressed and changes LGTM.\nI just +2 for now to leave a chance to Takashi to confirm that everything is ok for him",
+      "revId": "106e48e8031293e43f9d2e3bd8f413a9d5eaee02",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
