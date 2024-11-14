@@ -51,6 +51,23 @@
       "parentUuid": "3fd48d58_3eebcf08",
       "revId": "c691f1ccd16a2e2a7da32eaeb5962791068a358a",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e81c66d1_506882bb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 9642
+      },
+      "writtenOn": "2024-11-14T11:00:49Z",
+      "side": 1,
+      "message": "Hi, this is how it\u0027s done in Prometheus client\u0027s default server [1]. I\u0027m not sure we are losing anything of value here.\n\n[1]: https://github.com/prometheus/client_python/blob/c89624f784c344803699d3bdcfb5c24b5e63307b/prometheus_client/exposition.py#L233",
+      "revId": "c691f1ccd16a2e2a7da32eaeb5962791068a358a",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
