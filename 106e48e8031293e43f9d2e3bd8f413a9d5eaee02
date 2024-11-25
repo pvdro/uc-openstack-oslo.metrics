@@ -1,0 +1,11 @@
+Code-Review+2: Daniel Bengtsson <dbengt@redhat.com>
+Code-Review+2: Hervé Beraud <herveberaud.pro@gmail.com>
+Workflow+1: Daniel Bengtsson <dbengt@redhat.com>
+Code-Review+2: Takashi Kajinami <kajinamit@oss.nttdata.com>
+Verified+2: Zuul
+Submitted-by: Zuul
+Submitted-at: Mon, 25 Nov 2024 16:58:53 +0000
+Reviewed-on: https://review.opendev.org/c/openstack/oslo.metrics/+/932710
+Comments-Total: 9
+Project: openstack/oslo.metrics
+Branch: refs/heads/master
