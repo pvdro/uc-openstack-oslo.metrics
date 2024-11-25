@@ -16,6 +16,23 @@
       "message": "Previous comments seems all addressed and changes LGTM.\nI just +2 for now to leave a chance to Takashi to confirm that everything is ok for him",
       "revId": "106e48e8031293e43f9d2e3bd8f413a9d5eaee02",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4dd56d9b_62a79445",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 9816
+      },
+      "writtenOn": "2024-11-25T16:12:13Z",
+      "side": 1,
+      "message": "Sorry I didn\u0027t notice the notification somehow.",
+      "revId": "106e48e8031293e43f9d2e3bd8f413a9d5eaee02",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
