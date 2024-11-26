@@ -118,7 +118,3 @@ def main():
         os.remove(cfg.CONF.oslo_metrics.metrics_socket_file)
         m.stop()
         httpd.server_close()
-
-
-if __name__ == "__main__":
-    main()
