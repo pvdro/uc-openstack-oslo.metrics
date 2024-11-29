@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "78767030_4e267cb3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 28522
+      },
+      "writtenOn": "2024-11-29T10:17:52Z",
+      "side": 1,
+      "message": "That\u0027s seems a bit brutal to silent every WSGI server thing without allowing some configuration to enable/disable that, no?\n\nWouldn\u0027t be possible make it more optional?",
+      "revId": "477c563c6c29273508ad50904df19630997e5b6e",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
