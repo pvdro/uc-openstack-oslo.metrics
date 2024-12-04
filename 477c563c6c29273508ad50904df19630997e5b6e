@@ -34,6 +34,24 @@
       "parentUuid": "78767030_4e267cb3",
       "revId": "477c563c6c29273508ad50904df19630997e5b6e",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "654fb40e_193cf80c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 11583
+      },
+      "writtenOn": "2024-12-04T14:20:02Z",
+      "side": 1,
+      "message": "The fact is that it\u0027s logging outside of any control from the service. And it\u0027s not adding any value.",
+      "parentUuid": "f2af859c_6d2d49ca",
+      "revId": "477c563c6c29273508ad50904df19630997e5b6e",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
