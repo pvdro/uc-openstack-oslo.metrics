@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d316ffd9_3ab0a1a7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 10342
+      },
+      "writtenOn": "2024-12-12T22:04:03Z",
+      "side": 1,
+      "message": "What\u0027s the value of this change? Why limit the options of operators who might already have this pattern in use? At a minimum, it seems like it should be deprecated for a period.",
+      "revId": "60213af3bdc397252e2904873498bc6a4e46f8d3",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
