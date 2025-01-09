@@ -22,6 +22,30 @@
       },
       "revId": "5b478403278e69ca9fd822cb117c3e2aa49a6cda",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0aeff874_851aee92",
+        "filename": "oslo_metrics/__main__.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 29525
+      },
+      "writtenOn": "2025-01-09T15:11:48Z",
+      "side": 1,
+      "message": "Changing the permissions to `0o600` restricts access to the socket for other services. Users within the same group should retain write access to the socket, as some setups rely on each service running under its own user.",
+      "parentUuid": "e931de4c_22967cd8",
+      "range": {
+        "startLine": 101,
+        "startChar": 8,
+        "endLine": 101,
+        "endChar": 36
+      },
+      "revId": "5b478403278e69ca9fd822cb117c3e2aa49a6cda",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ],
   "submitRequirementResults": [
