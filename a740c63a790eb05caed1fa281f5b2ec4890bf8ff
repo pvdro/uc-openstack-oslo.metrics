@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "533236ef_b2171e89",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 10342
+      },
+      "writtenOn": "2025-01-10T19:10:27Z",
+      "side": 1,
+      "message": "Couple of things:\n- I find it incredibly hard to believe the logging is *never* needed for troubleshooting. What\u0027s the harm in making it configurable but default-disabled?\n- Even if this is a good change to make (I\u0027m not convinced), it must be documented in a release note.\n\nThere are environments where operators would have to explain why the service stopped logging when it used to; it\u0027s completely unacceptable IMO to change this without at least some notification (a releasenote at the minimum).",
+      "revId": "a740c63a790eb05caed1fa281f5b2ec4890bf8ff",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
