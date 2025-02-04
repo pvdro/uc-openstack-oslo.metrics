@@ -51,6 +51,23 @@
       "parentUuid": "6cf7314a_ce5f8ca0",
       "revId": "8d2a4d6eb4c17546009564f5993cdaa7eaf8f2c1",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "419e4b75_42bae56d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 308
+      },
+      "writtenOn": "2025-02-04T17:42:37Z",
+      "side": 1,
+      "message": "This was recently changed to quiet Bandit warnings, and it merged despite the author being totally unconvinced this was a good idea.\n\nSo it makes sense to revert back to the original permissions.",
+      "revId": "8d2a4d6eb4c17546009564f5993cdaa7eaf8f2c1",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
