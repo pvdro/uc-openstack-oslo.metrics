@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7552de0b_e79d1dd2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 308
+      },
+      "writtenOn": "2025-02-04T13:15:12Z",
+      "side": 1,
+      "message": "recheck looks like a transient test error",
+      "revId": "8d2a4d6eb4c17546009564f5993cdaa7eaf8f2c1",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
