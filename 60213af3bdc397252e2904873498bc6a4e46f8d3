@@ -16,6 +16,24 @@
       "message": "What\u0027s the value of this change? Why limit the options of operators who might already have this pattern in use? At a minimum, it seems like it should be deprecated for a period.",
       "revId": "60213af3bdc397252e2904873498bc6a4e46f8d3",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8836ee92_6e5a84f2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 28522
+      },
+      "writtenOn": "2025-02-06T09:07:22Z",
+      "side": 1,
+      "message": "I have a hard time seeing who could have the idea of ​​using oslo.metrics like that, but why not...",
+      "parentUuid": "d316ffd9_3ab0a1a7",
+      "revId": "60213af3bdc397252e2904873498bc6a4e46f8d3",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
