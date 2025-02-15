@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bd689357_ca042a39",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 9816
+      },
+      "writtenOn": "2025-02-15T14:04:57Z",
+      "side": 1,
+      "message": "This is a trivial optimization so I\u0027ll do fast-approval.",
+      "revId": "c64d51c1d5423b8d7442b3a349562340d4f7e3f5",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
