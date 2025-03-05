@@ -41,6 +41,30 @@
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3b9cc7c0_5a88d0ef",
+        "filename": "oslo_metrics/__main__.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 37598
+      },
+      "writtenOn": "2025-03-05T15:44:14Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d6a4dc39_b986937d",
+      "range": {
+        "startLine": 38,
+        "startChar": 8,
+        "endLine": 38,
+        "endChar": 14
+      },
+      "revId": "a194dd85d8f45b3dfbb40f0c8f5b18a410a368df",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d7b4357d_dcee9769",
@@ -54,6 +78,30 @@
       "writtenOn": "2025-03-05T10:29:10Z",
       "side": 1,
       "message": "This is not very accurate because this does not control whether the permission is set, but controls the actual permission set in the socket.\n\nSo I prefer something like \"Permission set to the unix domain socket file\"",
+      "range": {
+        "startLine": 39,
+        "startChar": 21,
+        "endLine": 39,
+        "endChar": 35
+      },
+      "revId": "a194dd85d8f45b3dfbb40f0c8f5b18a410a368df",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6ecb179f_41f41d45",
+        "filename": "oslo_metrics/__main__.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 37598
+      },
+      "writtenOn": "2025-03-05T15:44:14Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d7b4357d_dcee9769",
       "range": {
         "startLine": 39,
         "startChar": 21,
