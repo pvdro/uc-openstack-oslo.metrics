@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fb832196_cb8aadda",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 9816
+      },
+      "writtenOn": "2025-03-05T15:00:18Z",
+      "side": 1,
+      "message": "Sorry I overlooked this in my previous review, but could you please also add a release note to explain the new feature ?",
+      "revId": "09b1a8906a3b27b7c57075448f92b93d96818727",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
