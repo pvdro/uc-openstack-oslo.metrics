@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "de9f37ea_1f10a1f2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 9816
+      },
+      "writtenOn": "2025-03-05T10:29:10Z",
+      "side": 1,
+      "message": "Note that we are at the feature freeze phase and may not merge new features until stable branches are cut.",
+      "revId": "a194dd85d8f45b3dfbb40f0c8f5b18a410a368df",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d6a4dc39_b986937d",
+        "filename": "oslo_metrics/__main__.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 9816
+      },
+      "writtenOn": "2025-03-05T10:29:10Z",
+      "side": 1,
+      "message": "You can use IntOpt instead of StrOpt, with default set to 0x660",
+      "range": {
+        "startLine": 38,
+        "startChar": 8,
+        "endLine": 38,
+        "endChar": 14
+      },
+      "revId": "a194dd85d8f45b3dfbb40f0c8f5b18a410a368df",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d7b4357d_dcee9769",
+        "filename": "oslo_metrics/__main__.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 9816
+      },
+      "writtenOn": "2025-03-05T10:29:10Z",
+      "side": 1,
+      "message": "This is not very accurate because this does not control whether the permission is set, but controls the actual permission set in the socket.\n\nSo I prefer something like \"Permission set to the unix domain socket file\"",
+      "range": {
+        "startLine": 39,
+        "startChar": 21,
+        "endLine": 39,
+        "endChar": 35
+      },
+      "revId": "a194dd85d8f45b3dfbb40f0c8f5b18a410a368df",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
