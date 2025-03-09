@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5cbe9019_c3af204d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 9816
+      },
+      "writtenOn": "2025-03-09T12:47:45Z",
+      "side": 1,
+      "message": "Fixed a minor formatting in the release note. As noted, we may have to wait for branching before we merge this.",
+      "revId": "be7067daec2e012f95d4bdf009d7d02906c30af8",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
