@@ -16,6 +16,23 @@
       "message": "Fixed a minor formatting in the release note. As noted, we may have to wait for branching before we merge this.",
       "revId": "be7067daec2e012f95d4bdf009d7d02906c30af8",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "810d3b72_dd6a8614",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 28522
+      },
+      "writtenOn": "2025-03-10T09:09:22Z",
+      "side": 1,
+      "message": "LGTM. As we are in feature freeze, I let Takashi decide if we want to merge it now or after the branching.",
+      "revId": "be7067daec2e012f95d4bdf009d7d02906c30af8",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
