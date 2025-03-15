@@ -1,0 +1,8 @@
+Verified+2: Zuul
+Workflow+1: Takashi Kajinami <kajinamit@oss.nttdata.com>
+Code-Review+2: Takashi Kajinami <kajinamit@oss.nttdata.com>
+Submitted-by: Zuul
+Submitted-at: Sat, 15 Mar 2025 01:31:55 +0000
+Reviewed-on: https://review.opendev.org/c/openstack/oslo.metrics/+/944454
+Project: openstack/oslo.metrics
+Branch: refs/heads/stable/2025.1
