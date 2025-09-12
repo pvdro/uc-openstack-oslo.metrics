@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "09877870_aa69a732",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 11583
+      },
+      "writtenOn": "2025-09-12T12:46:31Z",
+      "side": 1,
+      "message": "Hello Team!\nSince 2025.2 branch is done, do you think we can move this forward?",
+      "revId": "68a6f51dcac64ae4093e1da67d4b769da2b72af2",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
