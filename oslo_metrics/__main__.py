@@ -33,6 +33,7 @@ oslo_metrics_configs = [
                default='/var/tmp/metrics_collector.sock',  # nosec
                help='Unix domain socket file to be used'
                     ' to send rpc related metrics'),
+    cfg.StrOpt('server_address', default='', help='Address to serve metrics.'),
     cfg.PortOpt('prometheus_port', default=3000,
                 help='Port number to expose metrics in prometheus format.'),
     cfg.IntOpt('metrics_socket_perm', default=0o660,
@@ -109,7 +110,8 @@ def main():
     app = make_wsgi_app()
     try:
         global httpd
-        httpd = make_server('', CONF.oslo_metrics.prometheus_port, app)
+        httpd = make_server(CONF.oslo_metrics.server_address,
+                            CONF.oslo_metrics.prometheus_port, app)
         signal.signal(signal.SIGTERM, handle_sigterm)
         httpd.serve_forever()
     except KeyboardInterrupt:

@@ -1,0 +1,4 @@
+---
+features:
+  - |
+    Added option to configure server address for serving metrics.
