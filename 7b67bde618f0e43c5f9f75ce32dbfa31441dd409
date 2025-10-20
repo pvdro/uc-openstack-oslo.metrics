@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "82686c2a_878f130e",
+        "filename": "oslo_metrics/__main__.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 11583
+      },
+      "writtenOn": "2025-10-20T14:53:01Z",
+      "side": 1,
+      "message": "if a later patchset should be pushed, maybe that would be worth adding an info about what the default values does (listeing on any address IIRC)",
+      "revId": "7b67bde618f0e43c5f9f75ce32dbfa31441dd409",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
