@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c34c7132_43eb6e01",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 17685
+      },
+      "writtenOn": "2025-11-13T13:09:11Z",
+      "side": 1,
+      "message": "recheck - fixes landed on devstack \u0026\u0026 everything have branched to unmaintained",
+      "revId": "208022f4fcd00a19622d58703f9d16534cac3f7d",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
