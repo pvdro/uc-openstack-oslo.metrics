@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "43c2658e_6816d2f9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 9816
+      },
+      "writtenOn": "2025-11-24T16:08:29Z",
+      "side": 1,
+      "message": "I agree with the change direction but have a few suggestions I think we should address before merging this.",
+      "revId": "83a97a666158fe1031e3b40878369fa28dbfb993",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c83d7ff1_52d46a5f",
+        "filename": "oslo_metrics/__main__.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 9816
+      },
+      "writtenOn": "2025-11-24T16:08:29Z",
+      "side": 1,
+      "message": "I wonder if this needs to be an address or can it be a hostname ? (if then _host would be a better naming)\n\nAlso for consistency with the existing prometheus_port option can we use the prometheus_ prefix ?",
+      "range": {
+        "startLine": 37,
+        "startChar": 16,
+        "endLine": 37,
+        "endChar": 30
+      },
+      "revId": "83a97a666158fe1031e3b40878369fa28dbfb993",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e170e10a_3680b7d2",
+        "filename": "releasenotes/notes/server-address-6baf333c21788995.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 9816
+      },
+      "writtenOn": "2025-11-24T16:08:29Z",
+      "side": 1,
+      "message": "Can we write the specific option name here ?",
+      "range": {
+        "startLine": 4,
+        "startChar": 10,
+        "endLine": 4,
+        "endChar": 16
+      },
+      "revId": "83a97a666158fe1031e3b40878369fa28dbfb993",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
