@@ -41,6 +41,30 @@
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c375d082_78fb2ff6",
+        "filename": "oslo_metrics/__main__.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 29525
+      },
+      "writtenOn": "2025-11-25T08:59:58Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c83d7ff1_52d46a5f",
+      "range": {
+        "startLine": 37,
+        "startChar": 16,
+        "endLine": 37,
+        "endChar": 30
+      },
+      "revId": "83a97a666158fe1031e3b40878369fa28dbfb993",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e170e10a_3680b7d2",
@@ -54,6 +78,30 @@
       "writtenOn": "2025-11-24T16:08:29Z",
       "side": 1,
       "message": "Can we write the specific option name here ?",
+      "range": {
+        "startLine": 4,
+        "startChar": 10,
+        "endLine": 4,
+        "endChar": 16
+      },
+      "revId": "83a97a666158fe1031e3b40878369fa28dbfb993",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2d4dd641_1c40aaac",
+        "filename": "releasenotes/notes/server-address-6baf333c21788995.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 29525
+      },
+      "writtenOn": "2025-11-25T08:59:58Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e170e10a_3680b7d2",
       "range": {
         "startLine": 4,
         "startChar": 10,
