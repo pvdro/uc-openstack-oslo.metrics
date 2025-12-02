@@ -22,6 +22,30 @@
       },
       "revId": "f3997ebace60de81bc2acae35ef6e136867e846a",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "507a1df3_4a4a299b",
+        "filename": "oslo_metrics/message_router.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 28522
+      },
+      "writtenOn": "2025-12-02T16:06:38Z",
+      "side": 0,
+      "message": "I personally prefer f-string",
+      "parentUuid": "9cffcc83_d15c0bfb",
+      "range": {
+        "startLine": 48,
+        "startChar": 22,
+        "endLine": 48,
+        "endChar": 70
+      },
+      "revId": "f3997ebace60de81bc2acae35ef6e136867e846a",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
