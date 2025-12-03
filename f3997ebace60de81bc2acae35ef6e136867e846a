@@ -70,6 +70,30 @@
       },
       "revId": "f3997ebace60de81bc2acae35ef6e136867e846a",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "46d4b9a3_1abecafd",
+        "filename": "oslo_metrics/message_router.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 28522
+      },
+      "writtenOn": "2025-12-03T10:20:46Z",
+      "side": 0,
+      "message": "Indeed, you are right about the deferring of the formatting.",
+      "parentUuid": "f719c56f_4336a040",
+      "range": {
+        "startLine": 48,
+        "startChar": 22,
+        "endLine": 48,
+        "endChar": 70
+      },
+      "revId": "f3997ebace60de81bc2acae35ef6e136867e846a",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
