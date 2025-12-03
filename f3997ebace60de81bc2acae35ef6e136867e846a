@@ -94,6 +94,30 @@
       },
       "revId": "f3997ebace60de81bc2acae35ef6e136867e846a",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "095d7c8f_593d5d8d",
+        "filename": "oslo_metrics/message_router.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 9816
+      },
+      "writtenOn": "2025-12-03T13:26:04Z",
+      "side": 0,
+      "message": "I\u0027ve prepared https://review.opendev.org/c/openstack/oslo.metrics/+/969420 . Can we merge it first ?",
+      "parentUuid": "46d4b9a3_1abecafd",
+      "range": {
+        "startLine": 48,
+        "startChar": 22,
+        "endLine": 48,
+        "endChar": 70
+      },
+      "revId": "f3997ebace60de81bc2acae35ef6e136867e846a",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
