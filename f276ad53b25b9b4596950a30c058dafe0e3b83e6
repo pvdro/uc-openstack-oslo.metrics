@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2b1a6f5e_24d7473e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 28522
+      },
+      "writtenOn": "2025-12-04T16:21:21Z",
+      "side": 1,
+      "message": "At first glance it LGTM, lets wait for CI",
+      "revId": "f276ad53b25b9b4596950a30c058dafe0e3b83e6",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
