@@ -16,6 +16,24 @@
       "message": "I\u0027m not great at doing this myself, but do we want to bump the minimum version of `oslo.log` to ensure we always pull in the typed version?",
       "revId": "48e02abf4195573d6e6b9088fd0efc3267df1e73",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1ada2617_d4d0153f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 9816
+      },
+      "writtenOn": "2026-02-17T12:46:05Z",
+      "side": 1,
+      "message": "I got the same thought, but decided not to bump the min version because this affects only mypy and bump for that specific type check (not enforced during runtime) is too much.",
+      "parentUuid": "6cb80623_5c2ffc6b",
+      "revId": "48e02abf4195573d6e6b9088fd0efc3267df1e73",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
