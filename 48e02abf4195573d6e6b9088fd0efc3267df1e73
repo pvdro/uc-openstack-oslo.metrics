@@ -52,6 +52,24 @@
       "parentUuid": "6cb80623_5c2ffc6b",
       "revId": "48e02abf4195573d6e6b9088fd0efc3267df1e73",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4dbc0002_42f1a70c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 9816
+      },
+      "writtenOn": "2026-02-17T12:46:40Z",
+      "side": 1,
+      "message": "Another point is that we haven\u0027t maintained the min version of 3rd party libraries for type check so far.",
+      "parentUuid": "1ada2617_d4d0153f",
+      "revId": "48e02abf4195573d6e6b9088fd0efc3267df1e73",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
