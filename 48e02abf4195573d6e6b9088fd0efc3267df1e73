@@ -1,0 +1,9 @@
+Workflow+1: Stephen Finucane <stephenfin@redhat.com>
+Verified+2: Zuul
+Code-Review+2: Stephen Finucane <stephenfin@redhat.com>
+Submitted-by: Zuul
+Submitted-at: Tue, 17 Feb 2026 14:30:51 +0000
+Reviewed-on: https://review.opendev.org/c/openstack/oslo.metrics/+/977039
+Comments-Total: 4
+Project: openstack/oslo.metrics
+Branch: refs/heads/master
