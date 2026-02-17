@@ -1,0 +1,10 @@
+Verified+2: Zuul
+Code-Review+2: Stephen Finucane <stephenfin@redhat.com>
+Workflow+1: Stephen Finucane <stephenfin@redhat.com>
+Code-Review+1: Arnaud Morin <arnaud.morin@gmail.com>
+Workflow+1: Takashi Kajinami <kajinamit@oss.nttdata.com>
+Submitted-by: Zuul
+Submitted-at: Tue, 17 Feb 2026 16:57:59 +0000
+Reviewed-on: https://review.opendev.org/c/openstack/oslo.metrics/+/977077
+Project: openstack/oslo.metrics
+Branch: refs/heads/master
