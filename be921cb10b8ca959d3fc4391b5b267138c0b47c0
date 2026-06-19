@@ -16,6 +16,24 @@
       "message": "Can we merge https://review.opendev.org/c/openstack/oslo.metrics/+/992690 instead ?",
       "revId": "be921cb10b8ca959d3fc4391b5b267138c0b47c0",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d04cc2ab_a9fcc151",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2026-06-19T20:50:22Z",
+      "side": 1,
+      "message": "I will say let\u0027s start testing the py314 as voting oterwise its seems odd to declare the support.",
+      "parentUuid": "42cd39b2_34719d89",
+      "revId": "be921cb10b8ca959d3fc4391b5b267138c0b47c0",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
