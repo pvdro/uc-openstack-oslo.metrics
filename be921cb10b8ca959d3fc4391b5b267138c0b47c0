@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "42cd39b2_34719d89",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 9816
+      },
+      "writtenOn": "2026-06-19T12:17:02Z",
+      "side": 1,
+      "message": "Can we merge https://review.opendev.org/c/openstack/oslo.metrics/+/992690 instead ?",
+      "revId": "be921cb10b8ca959d3fc4391b5b267138c0b47c0",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
